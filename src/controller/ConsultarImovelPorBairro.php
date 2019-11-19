@@ -1,6 +1,5 @@
 <?php
     include_once '../persistence/Connection.php';
-    include_once '../persistence/InquilinoDAO.php';
     include_once '../persistence/ImovelDAO.php';
 
     $bairro = $_POST['bairro'];
