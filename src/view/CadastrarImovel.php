@@ -53,8 +53,7 @@
                             <div class="classynav">
                                 <ul id="nav">
                                     <li class="active"><a href="../index.php">Home</a></li>
-                                    <li><a href="AreaLogin.php">Login</a></li>
-                                    <li><a href="AreaCadastro.php">Cadastro</a></li>
+                                    
                                 </ul>
                             </div>
                             <!-- Nav End -->
@@ -120,7 +119,7 @@
                                 </div>
 
                                 <button type="submit" style="margin: 0 15px;" class="btn roberto-btn mt-15">Cadastrar</button>
-                                <button type="button" style="margin: 0 15px;" class="btn roberto-btn mt-15">Cancelar</button><br>
+                                
                             </div>
                         </form>
                     </div>
