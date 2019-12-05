@@ -17,4 +17,6 @@
 
     $imovelDAO = new ImovelDAO();
     $imovelDAO->salvar($imovel, $conexao);
+	
+	
 ?>
